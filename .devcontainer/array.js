@@ -1,41 +1,41 @@
-//array is a collection of difrrent type of element
+// array is a collection of difrrent type of element
 // - isme size baad me change ho skta 
 // - element acces krne k liye index use hote , index 0 se shuru hote 
 // - array copy me shallow copy bnata h mtlb agr kuch change hoga direct main copy  me bhi change hoa, mtlb same refrence point .not  deep copy .
 
-// const myArr=[ 2, 3,6,7,8,8]
-// const books=["teri deewani","twisted love"]
-// const Arr= new Array(1,"jiya",3,"js")
-// console.log(books[1]);
+const myArr=[ 2, 3,6,7,8,8]
+const books=["teri deewani","twisted love"]
+const Arr= new Array(1,"jiya",3,"js")
+console.log(books[1]);
 
-// // //array operation
-// myArr.push(10) // ens me 10 add hoga
-// console.log(myArr);
-// myArr.pop() // end se element remove hoga
-// console.log(myArr);
-// books.unshift("brutally yours") // starting me element hoga but optimize nhi h to jada use nhi hota
-// console.log(books);
-// books.shift() // starting se remove hoga
-// console.log(books);
+// //array operation
+myArr.push(10) // ens me 10 add hoga
+console.log(myArr);
+myArr.pop() // end se element remove hoga
+console.log(myArr);
+books.unshift("brutally yours") // starting me element hoga but optimize nhi h to jada use nhi hota
+console.log(books);
+books.shift() // starting se remove hoga
+console.log(books);
 
-// console.log(Arr.includes(2)); // btawega aaray me vo value h ya nhi boolean return krega
-// console.log(Arr.indexOf(1)); // index dega agr value present hogi agr nhi hogi to -1
-// console.log(Arr.indexOf(1));
+console.log(Arr.includes(2)); // btawega aaray me vo value h ya nhi boolean return krega
+console.log(Arr.indexOf(1)); // index dega agr value present hogi agr nhi hogi to -1
+console.log(Arr.indexOf(1));
 
-// // slice or splice 
+// slice or splice 
 
-// console.log("A " , myArr);
+console.log("A " , myArr);
 
-// const myn1= myArr.slice(1,3) // 1 or 2 add hoga 3 nhi 
+const myn1= myArr.slice(1,3) // 1 or 2 add hoga 3 nhi 
 
-// console.log(myn1); 
+console.log(myn1); 
 
-// console.log("B", myArr);
+console.log("B", myArr);
 
-// const myn2= myArr.splice(1,3 ) // isme se 1 2 3 dono ht jaenge but splice me main array me bhi change ho jaega , vha se element re
-// // remove honge jb slice me original aarray same hogi.
-// console.log("c",myArr);
-// console.log(myn2);
+const myn2= myArr.splice(1,3 ) // isme se 1 2 3 dono ht jaenge but splice me main array me bhi change ho jaega , vha se element re
+// remove honge jb slice me original aarray same hogi.
+console.log("c",myArr);
+console.log(myn2);
 
 //MORE OPERATIONS
 
