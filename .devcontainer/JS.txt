@@ -1,0 +1,44 @@
+JAVASCRIPT EXECUTION CONTEXT
+
+                            EXAMPLE TO UNDERSTAND
+                            let val1=10
+                            let val2=5
+                            function addNum=(num1, num2){
+                                let total= num1+num2return total
+                            }
+                            let result1=addNum(val1, val2)
+                            let result2=(10, 2)
+
+
+
+
+
+-GLOBAL EXECUTION CONTEXT
+-FUNCTION EXECUTION
+-EVAL EC
+
+# {} phases
+-memory creation phase (creation phase)
+-execution phase
+                         1. GLOBAL EXECUTION (SBSE PHELE YHA JATA H CODE YA THIS HOTA H)
+                                               
+                         2. MEMORY PHASE(yha sirf variable define hote h hota h (1st cycle))
+                         (val 1- undefined , val2 -undefined, addNum-definition, result1- undefined,result2- undefined)  
+
+                         3.EXECUTION PHASE(Value assign hoti h) 
+                           val1-10
+                           val2-5
+                           addNum ( jb koi function aaega use liye dubara se environment create hoga [ new variable environment+execution thered])
+                                  --MEMORY PHASE(val1-undefined, val2-undefined, total- undefined)
+                                  --EXECUTION CONTECT (Yha code actual variable k saath execute hoga)
+                                       num1-10, num2-5, total-15(total return ho jaega global execution context)
+                                             [jo environment function k liye bna tha vo delete ho jaega]
+                            
+                            result=15(function k baad vps execution phase me result aaega)
+
+                AB JITNI BAAR BHI FUNCTION CALL HOGA DUBARA ENVIRONMENT OR THRED BNEGE OR SAARE STEPS REPEAT HONGE MEMOER OR EXECUTION
+                PHASE K PHIR RESULT2 MILEGA OR ENVIRONMENT DELETE HOGA
+
+
+#CALL STACK 
+agr ek function ya method k andr dusre ko call call kr lia jaye or stack me ek se jada method h ,to LIFO aaproach follow hogi 
